@@ -1,0 +1,16 @@
+.heading{
+    color: maroon;
+}
+
+div{
+    width: 100%;
+    height: auto;
+    background-color: antiquewhite;
+}
+.username{
+    font-style: italic;
+}
+
+.con{
+    font-size: 2.rem;
+}
